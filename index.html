@@ -9,13 +9,22 @@
 <body>
 <div class="quiz">
   <h1>Quiz App</h1>
-  <div id="progress"></div>
-  <div id="question"></div>
-  <div id="options"></div>
-  <div id="result"></div>
-  <button id="nextBtn" style="display:none">Next</button>
-  <button id="restartBtn" style="display:none">Restart</button>
-  <p id="score"></p>
+  <div id="categorySelect">
+    <p class="subtitle">Choose a category:</p>
+    <button class="cat-btn" data-category="fun">🎉 Fun Facts</button>
+    <button class="cat-btn" data-category="general">🌍 General Knowledge</button>
+    <button class="cat-btn" data-category="science">🔬 Science</button>
+  </div>
+  <div id="quizArea" style="display:none">
+    <div id="progress"></div>
+    <div id="question"></div>
+    <div id="options"></div>
+    <div id="result"></div>
+    <button id="nextBtn" style="display:none">Next</button>
+    <button id="restartBtn" style="display:none">Play Again</button>
+    <button id="changeCatBtn" style="display:none" class="secondary">Change Category</button>
+    <p id="score"></p>
+  </div>
 </div>
 <script src="script.js"></script>
 </body>
