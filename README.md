@@ -1,14 +1,13 @@
-# Quiz App
+# Quiz Pop
 
-Interactive quiz website built with HTML, CSS, and JavaScript.
+Quiz game with a landing page and short presentation, in HTML, CSS and vanilla JS.
 
 ## Features
-- Multiple-choice questions with instant feedback
-- Score tracking and progress bar
-- Responsive, accessible
+- Six categories of ten questions with shuffled questions and answers
+- Instant feedback, fun facts, streaks and confetti
+- Best score saved per category
+- Keys 1–4 answer, arrow keys change slides
+- Respects reduced-motion settings
 
 ## Run
-Open `index.html` in your browser.
-
-## Tech
-HTML, CSS, Vanilla JS
+Unzip, keep the files together and open `index.html`.
